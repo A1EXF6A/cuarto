@@ -1,0 +1,53 @@
+nav {
+    position: relative;
+    margin: auto;
+    width: 100%;
+    height: auto;
+    background-color: rgb(86, 16, 16);
+}
+
+nav ul {
+    position: relative;
+    margin: auto;
+    width: 100%;
+    text-align: center;
+}
+
+nav ul li {
+    display: inline-block;
+    margin: auto;
+    width: 24%;
+    line-height: 50px;
+    list-style: none;
+    color: white;
+}
+
+nav li a {
+    color: white;
+    padding: 30px;
+}
+header {
+    position: relative;
+    margin: auto;
+    padding: 30px;
+}
+img{
+    width: 100%;
+    height: auto;
+    text-align: center;
+}
+body{
+    background: white;
+}
+footer{
+    background-color: rgb(86, 16, 16);
+    text-align: center;
+    font-size: xx-large;
+    color: aliceblue;
+}
+
+.texto{
+    text-align: left;
+    font-size: 16px;
+    color: black;
+}
