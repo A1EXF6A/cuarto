@@ -1,21 +1,13 @@
 <html>
 <head>
 <title> Cuarto </title>
-
-<link rel="stylesheet" href="CSS/estilo.css">
-<script src = "services/operations.js"></script>
-<link rel="stylesheet" type="text/css" href="jquery/themes/default/easyui.css">
-<link rel="stylesheet" type="text/css" href="jquery/themes/icon.css">
-<link rel="stylesheet" type="text/css" href="jquery/themes/color.css">
-<link rel="stylesheet" type="text/css" href="jquery/demo/demo.css">
-
-
     <link rel="stylesheet" type="text/css" href="jquery/themes/default/easyui.css">
     <link rel="stylesheet" type="text/css" href="jquery/themes/icon.css">
     <link rel="stylesheet" type="text/css" href="jquery/themes/color.css">
     <link rel="stylesheet" type="text/css" href="jquery/demo/demo.css">
     <script type="text/javascript" src="jquery/jquery.min.js"></script>
     <script type="text/javascript" src="jquery/jquery.easyui.min.js"></script>
+    <link rel="stylesheet" href="CSS/estilo.css">
     <?php
     include_once "controllers/controllers.php"; 
     ?>
